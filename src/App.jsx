@@ -133,11 +133,18 @@ const HeroSection = () => (
       </FadeIn>
       
       <FadeIn delay={0.3}>
-        <h1 className="text-4xl md:text-6xl lg:text-[5.5rem] font-bold text-white tracking-tighter leading-[1.05] mb-8 drop-shadow-[0_0_40px_rgba(255,255,255,0.1)]">
-          这里发生的故事，不是脚本
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-purple-100 to-purple-400 inline ml-3">
+        <h1 className="text-4xl md:text-6xl lg:text-[5rem] font-bold text-white tracking-tighter leading-[1.1] mb-8 text-center">
+          
+          {/* 第一行 */}
+          <span className="block whitespace-nowrap">
+            这里发生的故事，不是脚本
+          </span>
+
+          {/* 第二行 */}
+          <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-purple-100 to-purple-400 mt-4">
             是你参与的结果。
           </span>
+
         </h1>
       </FadeIn>
 
